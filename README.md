@@ -11,6 +11,10 @@ A minimalist, single-header, public-domain 2D game library for Windows inspired 
 * **2D Camera & Math:** World/screen coordinate transforms, delta-time loop, random values, and AABB/circle collision checks.
 * **Optional single-header modules:** Enable sprites, bitmap text, streaming audio, or gamepad input only when needed.
 
+## Requirements
+If you use miniray with TCC, install the full version of WinAPI for TCC, copy the "include" folder, and paste it into your TCC installation (without deleting any existing files); replace any duplicate files, and you're all set.
+[Click](https://download.savannah.gnu.org/releases/tinycc/) to go to the downloads.
+
 ## Quick Start
 
 Define `MINIRAY_IMPLEMENTATION` in **one** `.c` file before including `miniray.h`:
